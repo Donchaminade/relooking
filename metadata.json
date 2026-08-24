@@ -1,0 +1,6 @@
+{
+  "name": "Relooking Consulting - Lomé",
+  "description": "Maison de haute couture, costumes sur-mesure et conseil en image à Lomé, Togo. Découvrez nos créations signatures et réservez votre consultation privée.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
